@@ -4,6 +4,8 @@
 
 *日本語版: [README.md](README.md) — the Japanese README is the canonical one.*
 
+> **Development is frozen as of 2026-11-30.** The tomobit core met the withdrawal condition of [ADR-0061](https://github.com/Rererr/tomobit/blob/main/docs/decisions/ADR-0061-the-outcome-is-observed-not-owned.md) and was frozen, so this repository is kept as a research record as well.
+
 A desktop chat GUI for [tomobit](https://github.com/Rererr/tomobit).
 
 It is the **third renderer** — after the terminal and the face window — and an

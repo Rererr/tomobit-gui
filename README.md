@@ -4,6 +4,8 @@
 
 *English: [README.en.md](README.en.md)（正本はこの日本語版）*
 
+> **2026-11-30 から開発を凍結しています。** 本体 tomobit が [ADR-0061](https://github.com/Rererr/tomobit/blob/main/docs/decisions/ADR-0061-the-outcome-is-observed-not-owned.md) の撤退条件に達して凍結したのに合わせ、このリポジトリも研究記録として残しています。
+
 [tomobit](https://github.com/Rererr/tomobit) のChatGPT寄りチャットGUI。
 端末・顔窓に続く**第三のレンダラ + 入力の器**であり、会話は本体の
 `tomobit chat`（pipe mode）を透過して単一の台帳（`~/.tomobit/tomobit.db`）に積まれる。
